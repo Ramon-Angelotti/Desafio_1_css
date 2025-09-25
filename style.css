@@ -1,0 +1,113 @@
+* {
+    font-family: "Montserrat", sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header {
+    margin-top: 47px;
+    /*margem superior do header*/
+    margin-left: 42px;
+    /*margem esquerda do header*/
+}
+
+
+.link_inicio {
+    font-weight: 400;
+    /*peso da fonte do link*/
+    font-size: 14px;
+    /*tamanho da fonte do link*/
+    line-height: 21px;
+    /*altura da linha do link*/
+    text-align: center;
+    /*alinhamento do texto do link*/
+    letter-spacing: 0.875px;
+    /*espaçamento entre letras do link*/
+    color: #17233d;
+    /*cor do texto do link*/
+    margin-right: 32px;
+    /*margem direita do link*/
+    text-decoration: none;
+    /*sem sublinhado no link*/
+}
+
+.botao_sign {
+    background: #6fbf44;
+    /*cor de fundo do botão*/
+    border: 1px solid #4cb538;
+    /*borda do botão*/
+    border-radius: 6px;
+    /*bordas arredondadas do botão*/
+    width: 124px;
+    /*largura do botão*/
+    height: 51px;
+    /*altura do botão*/
+    cursor: pointer;
+    /*cursor de ponteiro ao passar sobre o botão*/
+    font-weight: 500;
+    /*peso da fonte do botão*/
+    line-height: 24px;
+    /*altura da linha do botão*/
+    letter-spacing: 1px;
+    /*espaçamento entre letras do botão*/
+    color: #ffffff;
+    /*cor do texto do botão*/
+}
+
+img {
+    margin-top: 163px 0 0 123px;
+    /*margem superior e esquerda da imagem*/
+    display: inline-block;
+    /*exibição em bloco para a imagem*/
+}
+
+section {
+    display: inline-block;
+    margin-left: 85px;
+    /*margem esquerda da seção*/
+
+}
+
+h1 {
+    font-weight: 700;
+    /*peso da fonte do título*/
+    font-size: 62px;
+    /*tamanho da fonte do título*/
+    line-height: 82px;
+    /*altura da linha do título*/
+    letter-spacing: 0.5px;
+    /*espaçamento entre letras do título*/
+    color: #161a49;
+    /*cor do texto do título*/
+   
+    width: 493px;
+}
+
+p {
+    font-weight: 400;
+    /*peso da fonte do parágrafo*/
+    font-size: 18px;
+    /*tamanho da fonte do parágrafo*/
+    line-height: 33px;
+    /*altura da linha do parágrafo*/
+    letter-spacing: 0.5px;
+    /*espaçamento entre letras do parágrafo*/
+    width: 493px;
+    /*largura do parágrafo*/
+    color: #4b505a;
+    /*cor do texto do parágrafo*/
+    margin-top: 57px;
+    /*margem superior do parágrafo*/
+    margin-bottom: 55px;
+    /*margem inferior do parágrafo*/
+
+}
+
+.link-main {
+    text-decoration: none;
+    /*sem sublinhado no link principal*/
+    cursor: pointer;
+    /*cursor de ponteiro ao passar sobre o link principal*/
+    color: #4cb538
+}
